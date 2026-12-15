@@ -1,0 +1,22 @@
+[baseline] aleatoire: 0.14 pommes/episode (200 eps)
+[ep 50] train_score=0 eps=0.867 loss_ema=0.580 | greedy_mean=7.00 greedy_max=15 | t=1s
+[ep 100] train_score=0 eps=0.790 loss_ema=0.749 | greedy_mean=9.45 greedy_max=26 | t=2s
+[ep 150] train_score=0 eps=0.701 loss_ema=0.773 | greedy_mean=4.45 greedy_max=12 | t=3s
+[ep 200] train_score=0 eps=0.617 loss_ema=0.864 | greedy_mean=12.25 greedy_max=23 | t=4s
+[ep 250] train_score=0 eps=0.545 loss_ema=1.203 | greedy_mean=11.75 greedy_max=23 | t=6s
+[ep 300] train_score=0 eps=0.464 loss_ema=1.860 | greedy_mean=11.95 greedy_max=25 | t=7s
+[ep 350] train_score=2 eps=0.380 loss_ema=1.916 | greedy_mean=12.50 greedy_max=21 | t=9s
+[ep 400] train_score=3 eps=0.290 loss_ema=2.604 | greedy_mean=12.65 greedy_max=24 | t=10s
+[ep 450] train_score=5 eps=0.203 loss_ema=2.622 | greedy_mean=13.05 greedy_max=24 | t=12s
+[ep 500] train_score=4 eps=0.081 loss_ema=3.701 | greedy_mean=15.45 greedy_max=26 | t=14s
+[ep 550] train_score=14 eps=0.050 loss_ema=4.339 | greedy_mean=15.50 greedy_max=33 | t=19s
+[ep 600] train_score=11 eps=0.050 loss_ema=4.815 | greedy_mean=18.60 greedy_max=30 | t=24s
+[ep 650] train_score=21 eps=0.050 loss_ema=5.775 | greedy_mean=17.30 greedy_max=27 | t=30s
+[ep 700] train_score=4 eps=0.050 loss_ema=5.845 | greedy_mean=18.60 greedy_max=26 | t=35s
+[ep 750] train_score=18 eps=0.050 loss_ema=6.231 | greedy_mean=18.45 greedy_max=28 | t=40s
+[ep 800] train_score=18 eps=0.050 loss_ema=5.847 | greedy_mean=20.50 greedy_max=34 | t=45s
+[ep 850] train_score=7 eps=0.050 loss_ema=5.505 | greedy_mean=18.40 greedy_max=33 | t=50s
+[ep 900] train_score=8 eps=0.050 loss_ema=6.363 | greedy_mean=17.15 greedy_max=26 | t=56s
+[ep 950] train_score=27 eps=0.050 loss_ema=5.348 | greedy_mean=19.20 greedy_max=31 | t=60s
+[ep 1000] train_score=6 eps=0.050 loss_ema=4.761 | greedy_mean=18.05 greedy_max=31 | t=65s
+[done] best_greedy=34 (random=0.14) en 65s -> results.json + replay_best.json
